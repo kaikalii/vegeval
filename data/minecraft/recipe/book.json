@@ -6,11 +6,6 @@
     "minecraft:paper",
     "minecraft:paper",
     [
-      "minecraft:string",
-      "minecraft:slime_ball",
-      "minecraft:honey_bottle"
-    ],
-    [
       "minecraft:leather",
       "minecraft:big_dripleaf",
       "minecraft:lily_pad"
