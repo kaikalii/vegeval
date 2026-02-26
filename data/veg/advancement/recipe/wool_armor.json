@@ -1,0 +1,104 @@
+{
+    "parent": "minecraft:recipes/root",
+    "criteria": {
+        "has_wool": {
+            "conditions": {
+                "items": [
+                    {
+                        "items": "#wool"
+                    }
+                ]
+            },
+            "trigger": "minecraft:inventory_changed"
+        }
+    },
+    "requirements": [
+        [
+            "has_wool"
+        ]
+    ],
+    "rewards": {
+        "recipes": [
+            "veg:wool/helmet_white",
+            "veg:wool/helmet_orange",
+            "veg:wool/helmet_magenta",
+            "veg:wool/helmet_light_blue",
+            "veg:wool/helmet_yellow",
+            "veg:wool/helmet_lime",
+            "veg:wool/helmet_pink",
+            "veg:wool/helmet_gray",
+            "veg:wool/helmet_light_gray",
+            "veg:wool/helmet_cyan",
+            "veg:wool/helmet_purple",
+            "veg:wool/helmet_blue",
+            "veg:wool/helmet_brown",
+            "veg:wool/helmet_green",
+            "veg:wool/helmet_red",
+            "veg:wool/helmet_black",
+            "veg:wool/chestplate_white",
+            "veg:wool/chestplate_orange",
+            "veg:wool/chestplate_magenta",
+            "veg:wool/chestplate_light_blue",
+            "veg:wool/chestplate_yellow",
+            "veg:wool/chestplate_lime",
+            "veg:wool/chestplate_pink",
+            "veg:wool/chestplate_gray",
+            "veg:wool/chestplate_light_gray",
+            "veg:wool/chestplate_cyan",
+            "veg:wool/chestplate_purple",
+            "veg:wool/chestplate_blue",
+            "veg:wool/chestplate_brown",
+            "veg:wool/chestplate_green",
+            "veg:wool/chestplate_red",
+            "veg:wool/chestplate_black",
+            "veg:wool/leggings_white",
+            "veg:wool/leggings_orange",
+            "veg:wool/leggings_magenta",
+            "veg:wool/leggings_light_blue",
+            "veg:wool/leggings_yellow",
+            "veg:wool/leggings_lime",
+            "veg:wool/leggings_pink",
+            "veg:wool/leggings_gray",
+            "veg:wool/leggings_light_gray",
+            "veg:wool/leggings_cyan",
+            "veg:wool/leggings_purple",
+            "veg:wool/leggings_blue",
+            "veg:wool/leggings_brown",
+            "veg:wool/leggings_green",
+            "veg:wool/leggings_red",
+            "veg:wool/leggings_black",
+            "veg:wool/boots_white",
+            "veg:wool/boots_orange",
+            "veg:wool/boots_magenta",
+            "veg:wool/boots_light_blue",
+            "veg:wool/boots_yellow",
+            "veg:wool/boots_lime",
+            "veg:wool/boots_pink",
+            "veg:wool/boots_gray",
+            "veg:wool/boots_light_gray",
+            "veg:wool/boots_cyan",
+            "veg:wool/boots_purple",
+            "veg:wool/boots_blue",
+            "veg:wool/boots_brown",
+            "veg:wool/boots_green",
+            "veg:wool/boots_red",
+            "veg:wool/boots_black",
+            "veg:wool/horse_armor_white",
+            "veg:wool/horse_armor_orange",
+            "veg:wool/horse_armor_magenta",
+            "veg:wool/horse_armor_light_blue",
+            "veg:wool/horse_armor_yellow",
+            "veg:wool/horse_armor_lime",
+            "veg:wool/horse_armor_pink",
+            "veg:wool/horse_armor_gray",
+            "veg:wool/horse_armor_light_gray",
+            "veg:wool/horse_armor_cyan",
+            "veg:wool/horse_armor_purple",
+            "veg:wool/horse_armor_blue",
+            "veg:wool/horse_armor_brown",
+            "veg:wool/horse_armor_green",
+            "veg:wool/horse_armor_red",
+            "veg:wool/horse_armor_black"
+        ]
+    }
+}

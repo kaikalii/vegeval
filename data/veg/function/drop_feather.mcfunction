@@ -1,0 +1,10 @@
+# Must be adult
+execute store result score #temp veg run data get entity @s Age
+execute unless score #temp veg matches 0.. run return 0
+
+# Random chance
+execute store result score #temp veg run random value 0..1000
+execute unless score #temp veg matches 0 run return 0
+
+# Summon feather
+summon item ~ ~ ~ {Item:{id:"feather",count:1}}
